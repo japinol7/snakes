@@ -11,8 +11,8 @@
 	author_gitHub: japinol7
 	author_twitter: @japinol
 	main module: snakes_game.py
-	requirements: pygame
-	Python requires: 3.14 or greater.
+	requirements: pygame-ce
+	Python requires: 3.15 or greater.
 
 
 ## Screenshots
